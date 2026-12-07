@@ -28,8 +28,8 @@
   --vp-c-gutter: #e2e8f0;
   --vp-input-border-color: var(--fit-control-border);
   --vp-input-bg-color: var(--fit-surface);
-  --vp-nav-bg-color: var(--fit-surface);
-  --vp-sidebar-bg-color: var(--vp-c-bg);
+  --vp-nav-bg-color: rgba(255, 255, 255, 0.92);
+  --vp-sidebar-bg-color: #ffffff;
   --vp-c-tip-1: var(--fit-school-blue);
   --vp-c-tip-soft: #f0f4f8;
   --vp-c-warning-1: #795400;
@@ -222,4 +222,73 @@ input[type="search"],select {border:1px solid var(--fit-control-border);border-r
   .VPContent,.VPDoc {padding:0!important;margin:0!important}.VPDoc .container {display:block!important}.VPDoc .content {max-width:none!important;padding:0!important}
   :root,.dark {--fit-surface:#fff;--vp-c-bg:#fff;--vp-c-text-1:#111;--vp-c-text-2:#333;--vp-c-brand-1:#0054a6;--fit-action-bg:#0054a6;--fit-action-text:#fff}
   .vp-doc table {overflow:visible;display:table;font-size:10pt}.vp-doc mjx-container {overflow:visible!important}.quiz-question {break-inside:avoid}
+}
+
+/* === HCMUE Management System Unified Shell & Card Polish === */
+.VPNavBar {
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+.VPSidebar {
+  background: var(--fit-surface) !important;
+  border-right: 1px solid var(--vp-c-divider) !important;
+}
+.VPSidebarItem.level-0 > .item > .text {
+  font-size: 11px !important;
+  font-weight: 700 !important;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: var(--vp-c-text-3) !important;
+}
+.VPSidebarItem .link {
+  border-radius: 10px;
+  padding: 7px 12px !important;
+  margin: 2px 0;
+  transition: background-color 0.15s ease, color 0.15s ease;
+}
+.VPSidebarItem .link:hover {
+  background: var(--vp-c-brand-soft);
+}
+.VPSidebarItem.is-active > .item > .link {
+  background: var(--fit-action-bg) !important;
+  color: var(--fit-action-text) !important;
+  font-weight: 600 !important;
+}
+.VPSidebarItem.is-active > .item > .link .text {
+  color: var(--fit-action-text) !important;
+}
+.VPDoc {
+  background: var(--vp-c-bg) !important;
+}
+.VPDoc .content-container {
+  background: var(--fit-surface);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 14px;
+  padding: 28px 32px;
+  box-shadow: 0 1px 2px rgba(15, 23, 42, 0.03);
+}
+@media (max-width: 768px) {
+  .VPDoc .content-container {
+    padding: 18px 16px;
+    border-radius: 12px;
+  }
+}
+.vp-doc table {
+  border-collapse: collapse;
+  border-radius: 12px;
+  overflow: hidden;
+  border: 1px solid var(--vp-c-divider);
+}
+.vp-doc th {
+  background: var(--vp-c-bg-alt);
+  font-size: 11px;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--vp-c-text-2);
+}
+.VPFooter {
+  background: var(--fit-surface) !important;
+  border-top: 1px solid var(--vp-c-divider) !important;
 }
