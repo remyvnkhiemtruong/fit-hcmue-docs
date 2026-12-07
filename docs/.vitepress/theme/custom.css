@@ -8,7 +8,7 @@
   --fit-faculty-blue: #162d4a;
   --fit-gold: #fdb813;
   --fit-surface: #ffffff;
-  --fit-control-border: #cbd5e1;
+  --fit-control-border: #64748b;
   --fit-action-bg: #1e3a5f;
   --fit-action-text: #ffffff;
   --fit-action-hover: #162d4a;
@@ -43,7 +43,7 @@
 }
 .dark {
   --fit-surface: #0f172a;
-  --fit-control-border: #334155;
+  --fit-control-border: #94a3b8;
   --fit-action-bg: #38bdf8;
   --fit-action-text: #020617;
   --fit-action-hover: #7dd3fc;
