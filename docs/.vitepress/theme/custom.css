@@ -59,8 +59,10 @@
   --vp-c-text-2: #94a3b8;
   --vp-c-text-3: #64748b;
   --vp-c-divider: #1e293b;
-  --vp-c-border: #334155;
+  --vp-c-border: #94a3b8;
   --vp-c-gutter: #1e293b;
+  --vp-nav-bg-color: #0f172a;
+  --vp-sidebar-bg-color: #0f172a;
   --vp-c-tip-1: #38bdf8;
   --vp-c-tip-soft: rgba(56, 189, 248, 0.12);
   --vp-c-warning-1: #f4d27c;
